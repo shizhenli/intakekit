@@ -1,0 +1,36 @@
+{
+  "slug": "intakekit",
+  "siteId": "G20-intakekit",
+  "brandName": "IntakeKit",
+  "tagline": "Client Intake Forms, Labels & File-Naming Templates",
+  "niche": "Small businesses organizing client intake forms and file records",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/intakekit",
+  "ga4MeasurementId": "",
+  "productName": "Business Intake & Feedback Forms Pack",
+  "productShortName": "Intake & Forms Pack",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_11xXncCfMnrfFazrreOIDI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "swiss-clean",
+  "heroImage": "/images/intakekit-hero.jpg",
+  "guideSlugs": [
+    "intake-form-friction-guide",
+    "client-file-naming-folder-structure-guide"
+  ],
+  "tools": [
+    "/tools/form-completion-estimator/",
+    "/tools/file-naming-generator/",
+    "/tools/form-field-audit/",
+    "/tools/folder-structure-builder/"
+  ],
+  "theme": {
+    "bg": "#F9F9FB",
+    "surface": "#FFFFFF",
+    "ink": "#111827",
+    "accent": "#E11D48",
+    "accent_soft": "#FFE4E6",
+    "secondary": "#1D4ED8"
+  }
+}

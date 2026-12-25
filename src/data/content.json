@@ -1,0 +1,1925 @@
+{
+  "slug": "intakekit",
+  "siteId": "G20-intakekit",
+  "brandName": "IntakeKit",
+  "designVariant": "swiss-clean",
+  "tagline": "Client Intake Forms, Labels & File-Naming Templates",
+  "siteUrl": "https://intakekit.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_11xXncCfMnrfFazrreOIDI",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Business Intake & Feedback Forms Pack",
+  "productShortName": "Intake & Forms Pack",
+  "serviceOnly": false,
+  "niche": "Small businesses organizing client intake forms and file records",
+  "hero": {
+    "eyebrow": "Intake forms, file names and client folders",
+    "titleHtml": "Ask once, file it right — <em>and find it again in five seconds.</em>",
+    "lead": "IntakeKit turns a long intake form into a shorter, better-ordered set of questions, then gives every client record a clean file name and a folder structure that survives handoffs. Use the free calculators, then run the records system from one offline workbook.",
+    "primaryCta": "Try the free form completion estimator",
+    "secondaryCta": "Get the $19 forms pack",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for small service businesses",
+      "Workbook works offline"
+    ],
+    "chip": "For studios, agencies, clinics, trades and solo service businesses",
+    "badgeLabel": "Sample intake form",
+    "badgeValue": "4.8 min",
+    "badgeNote": "14 fields · 8 required · 2 uploads",
+    "heroAlt": "A tidy client file drawer with labelled folders, an intake form on a clipboard and a laptop file list"
+  },
+  "seo": {
+    "homeTitle": "Client Intake Form & File-Naming Calculators | IntakeKit",
+    "homeDescription": "Free calculators for small businesses: estimate intake form completion time and friction, audit essential fields, generate consistent client file names and plan a client folder hierarchy — plus a $19 offline forms pack.",
+    "proKitTitle": "IntakeKit Business Intake & Feedback Forms Pack — $19 Offline Records Kit",
+    "proKitDescription": "Shorten client intake, audit the fields you actually need, generate clean file names and map a folder structure that lasts. Four linked worksheets, printable intake and feedback forms, a naming guide and a record starter for $19.",
+    "guidesTitle": "Client Intake Form, File Naming & Folder Structure Guides | IntakeKit",
+    "guidesDescription": "Practical guides for small businesses: cut intake form friction without losing essential details, audit required fields, set a file naming convention and build a client folder structure that is easy to hand off."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to keep client records",
+    "title": "From “can you resend that?” to a record you can find in five seconds.",
+    "lead": "Client records break in small ways: a 32-field intake form that clients abandon halfway, a file named final_final_v2.pdf, a folder structure that only the person who created it understands. IntakeKit puts the form, the field audit, the file name and the folder map in one system.",
+    "beforeTag": "Before IntakeKit",
+    "beforeTitle": "Long forms, vague files, missing details.",
+    "beforeLead": "You ask for everything up front, then chase missing answers by email. Files arrive with names that mean nothing to anyone else, and when a colleague or accountant needs a document, the search starts from the Downloads folder.",
+    "beforeItems": [
+      "Intake forms built from habit, with too many fields and unclear required questions.",
+      "Client files named by whoever saved them, with no date, client code or document type.",
+      "Folders that start sensible and become a pile of loose files within a month.",
+      "Feedback forms that collect comments but no score, next step or owner."
+    ],
+    "afterTag": "With IntakeKit",
+    "afterTitle": "Short form, complete record, predictable path.",
+    "afterLead": "You ask the essential questions once, audit the fields against completion data, generate a consistent file name and place every document in a folder hierarchy that has a clear owner and retention rule.",
+    "afterItems": [
+      "An intake form that collects the details needed to quote and deliver, no more.",
+      "A field audit that separates essential questions from nice-to-know clutter.",
+      "A file naming convention with client, project, document, version and status.",
+      "A folder hierarchy with an archive, retention rule and handoff-ready structure."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Client Intake & Records Workbook",
+        "description": "Four linked worksheets: Intake Form, Field Audit, File Naming and Folder Map.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Client Intake & Feedback Form Pack",
+        "description": "Editable intake, project brief and post-project feedback forms with a short-form and standard version.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "File Naming & Folder Structure Guide",
+        "description": "A printable one-page guide to naming tokens, versioning, folder depth and retention rules.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "CSV",
+        "title": "Client Record & Document Index Starter",
+        "description": "Editable rows for client code, project, document type, version, status, owner and retention.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the intake and records workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Business Intake & Feedback Forms Pack — built for a small team that needs client records to be findable by anyone, not just the person who saved them.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One client, one name, one place.",
+    "sideLead": "No blank tabs. Build the intake form, audit the fields, test a file name and map the folder hierarchy before the next client arrives.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: printable intake and feedback forms, a one-page naming and folder guide and an editable record and document index starter.",
+    "imageAlt": "Illustrated preview of the IntakeKit intake form, field audit, file naming and folder map workbook tabs",
+    "tabs": [
+      {
+        "key": "intake",
+        "label": "Intake Form",
+        "sheetTitle": "Intake_Form.xlsx · Standard client intake · 14 fields",
+        "columns": [
+          "Section",
+          "Field",
+          "Required",
+          "Type",
+          "Why it matters"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Contact",
+            "Full name",
+            "Yes",
+            "Short text",
+            "Matches record"
+          ],
+          [
+            "Project",
+            "Goal in one sentence",
+            "Yes",
+            "Long text",
+            "Sets scope"
+          ],
+          [
+            "Budget",
+            "Budget range",
+            "Yes",
+            "Dropdown",
+            "Qualifies fit"
+          ],
+          [
+            "Files",
+            "Reference upload",
+            "No",
+            "File",
+            "Speeds handoff"
+          ]
+        ],
+        "highlight": [
+          "5 sections",
+          "14 fields",
+          "8 required",
+          "2 uploads",
+          "4.8 min median"
+        ],
+        "footer": "A field stays on the form only when the answer changes the quote, the delivery or the record.",
+        "pill": "14-field standard form"
+      },
+      {
+        "key": "audit",
+        "label": "Field Audit",
+        "sheetTitle": "Field_Audit.xlsx · Completion by field",
+        "columns": [
+          "Field",
+          "Essential",
+          "Completion",
+          "Drop-off note",
+          "Action"
+        ],
+        "numericCols": [
+          2
+        ],
+        "rows": [
+          [
+            "Email",
+            "Yes",
+            "98%",
+            "Keep first",
+            "Keep"
+          ],
+          [
+            "Phone",
+            "No",
+            "82%",
+            "Optional for email clients",
+            "Make optional"
+          ],
+          [
+            "Budget",
+            "Yes",
+            "71%",
+            "Use range options",
+            "Add dropdown"
+          ],
+          [
+            "Brief",
+            "Yes",
+            "66%",
+            "Add helper text",
+            "Shorten prompt"
+          ]
+        ],
+        "highlight": [
+          "14 fields",
+          "8 essential",
+          "3 to simplify",
+          "66% lowest completion",
+          "Score 82"
+        ],
+        "footer": "Completion is the share of recent clients who answered the field; low completion on an essential field points to unclear wording.",
+        "pill": "82 intake audit score"
+      },
+      {
+        "key": "naming",
+        "label": "File Naming",
+        "sheetTitle": "File_Naming.xlsx · Client record index",
+        "columns": [
+          "Client",
+          "Project",
+          "Document",
+          "Version",
+          "File name"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "C1042",
+            "Spring launch",
+            "Brief",
+            "v02",
+            "2026-05-12_C1042_SpringLaunch_Brief_v02"
+          ],
+          [
+            "C1042",
+            "Spring launch",
+            "Contract",
+            "v01",
+            "2026-05-12_C1042_SpringLaunch_Contract_v01"
+          ],
+          [
+            "C1058",
+            "Website refresh",
+            "Feedback",
+            "v03",
+            "2026-05-14_C1058_WebsiteRefresh_Feedback_v03"
+          ],
+          [
+            "C1061",
+            "Logo package",
+            "Handoff",
+            "v01",
+            "2026-05-18_C1061_LogoPackage_Handoff_v01"
+          ]
+        ],
+        "highlight": [
+          "5 tokens",
+          "Date first",
+          "Version included",
+          "Underscore separator",
+          "No spaces"
+        ],
+        "footer": "Names use date, client code, project, document type and version; the naming tab flags spaces and duplicate versions.",
+        "pill": "Consistent file names"
+      },
+      {
+        "key": "folders",
+        "label": "Folder Map",
+        "sheetTitle": "Folder_Map.xlsx · Client records hierarchy",
+        "columns": [
+          "Level",
+          "Folder",
+          "Contents",
+          "Retention",
+          "Owner"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "1",
+            "Clients",
+            "All active clients",
+            "7 years",
+            "Admin"
+          ],
+          [
+            "2",
+            "C1042_SpringLaunch",
+            "Project records",
+            "3 years",
+            "Lead"
+          ],
+          [
+            "3",
+            "02_Contracts",
+            "Signed SOW",
+            "7 years",
+            "Admin"
+          ],
+          [
+            "4",
+            "04_Handoff",
+            "Final files",
+            "2 years",
+            "Lead"
+          ]
+        ],
+        "highlight": [
+          "4 levels",
+          "3 root folders",
+          "5-year archive",
+          "Under 60-char paths",
+          "Owner assigned"
+        ],
+        "footer": "Folder depth stays at four levels so the path fits in shared links and remains readable in backup tools.",
+        "pill": "4-level folder map"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Is IntakeKit for service businesses or product sellers?",
+      "a": "It is built for small service businesses that collect client details and deliver a project: studios, agencies, clinics, trades, consultants and solo professionals. Product sellers can use the file naming and folder map, while the intake and feedback forms fit a service relationship best."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-client charges or renewals. The free web calculators stay free, and the workbook, printable forms, naming guide and record starter are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need special software or a database?",
+      "a": "No. The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The forms and naming guide are PDFs, and the record index is a plain .csv. No macros, add-ins or paid database are required."
+    },
+    {
+      "q": "Can I use my own form fields and folder names?",
+      "a": "Yes. Replace the example fields, sections, document types and folder labels with your own. Keep the naming tokens and folder depth consistent so the index still matches the folder tree."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help adapting the intake form or file naming convention to your business, email support and we will help you get the kit running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A client record system that stays tidy.",
+    "lead": "Start with the free calculators. When you are ready to stop chasing missing details and searching for final_v2.pdf, the pack is $19 once — and it is yours to keep.",
+    "cardEyebrow": "IntakeKit Business Intake & Feedback Forms Pack",
+    "cardTitle": "Shorter intake, cleaner file names and a folder map in one workbook.",
+    "cardLead": "A complete intake and records kit for small businesses: intake form builder, field audit, file naming generator, folder map, printable forms and a document index.",
+    "note": "No subscription. No per-client fees. Works offline.",
+    "features": [
+      "4-tab Client Intake & Records Workbook (.xlsx)",
+      "Printable client intake, project brief and feedback forms (PDF)",
+      "File naming and folder structure guide (PDF)",
+      "Client record and document index starter with editable fields (.csv)",
+      "Field audit, naming and folder formulas linked across tabs",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Forms Pack — $19",
+    "guarantee": "14-day money-back guarantee. If the pack does not fit your client records workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Business Intake & Feedback Forms Pack",
+    "heroEyebrow": "IntakeKit Business Intake & Feedback Forms Pack",
+    "heroTitle": "Make the first form short and the last file easy to find.",
+    "heroLead": "Stop asking for thirty details and chasing the five that mattered. Get one offline workbook that keeps the intake form, field audit, file naming convention and folder hierarchy in sync — built for small businesses that want records anyone on the team can open.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-client charges. 14-day money-back guarantee.",
+    "cta": "Get the Forms Pack — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a short intake form, an essential-fields audit, a file naming builder and a folder map with ownership and retention.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from a messy intake to a findable client record.",
+    "stepsLead": "Audit the fields once, lock the naming convention and map the folders. After that, every new client follows the same path.",
+    "steps": [
+      {
+        "title": "Audit the intake fields",
+        "description": "List every question, mark whether it is essential and check completion from recent clients. Remove fields that do not change the quote, the delivery or the record."
+      },
+      {
+        "title": "Lock the file naming convention",
+        "description": "Choose date, client code, project, document type, version and status tokens. Generate examples and test that names stay readable in shared links and backups."
+      },
+      {
+        "title": "Map folders and hand off cleanly",
+        "description": "Build a four-level folder tree with an active client area, project folders, document folders and an archive. Assign an owner and retention rule to each level."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 forms pack.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the forms for client meetings and reuse the naming and folder rules on every new project.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators fix one field or file. The pack sets the whole record.",
+    "compareLead": "The free web calculators stay free. The pack is for small businesses that want the intake form, field audit, file naming and folder map in one offline file.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Intake form",
+        "Estimate completion time and friction for one form",
+        "Intake Form tab with sections, fields, required flags and reasons"
+      ],
+      [
+        "Field audit",
+        "Score one form and list missing essential fields",
+        "Field Audit tab with essential flag, completion rate and action"
+      ],
+      [
+        "File naming",
+        "Generate one file name from tokens",
+        "File Naming tab with client, project, document, version, status and file names"
+      ],
+      [
+        "Folder map",
+        "Plan a folder hierarchy for one client",
+        "Folder Map tab with level, folder, contents, retention and owner"
+      ],
+      [
+        "Printable forms",
+        "Not included",
+        "Client intake, project brief and feedback forms (PDF)"
+      ],
+      [
+        "Naming guide",
+        "Not included",
+        "File naming and folder structure guide (PDF)"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Pack questions",
+    "faqTitle": "A few things small teams ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The forms and naming guide are PDFs, and the record index starter is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use my own client codes and document types?",
+        "a": "Yes. Replace the example client codes, project names, document types and folder labels with your own. The naming and folder formulas adapt as long as you keep the token order consistent."
+      },
+      {
+        "q": "How short should a client intake form be?",
+        "a": "Short enough to finish in a few minutes and long enough to quote and deliver the work. Many service businesses do well with 10–15 fields, a few required questions and one optional upload. Use the form completion estimator to test the trade-off."
+      },
+      {
+        "q": "Does the pack include feedback forms?",
+        "a": "Yes. The printable form pack includes an intake form, a project brief and a post-project feedback form with rating, comments and a next-step field. The workbook's field audit can also be used on feedback forms."
+      },
+      {
+        "q": "How is the pack delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help adapting the naming convention or folder map, email support and we will help you get the pack running."
+      }
+    ],
+    "buyTitle": "Get the IntakeKit Business Intake & Feedback Forms Pack",
+    "buyLead": "Everything you need to shorten client intake, audit the fields, name files consistently and map a folder structure — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab intake form, field audit, file naming and folder map workbook (.xlsx)",
+      "Printable intake, project brief and feedback forms (PDF)",
+      "File naming and folder structure guide (PDF)",
+      "Client record and document index starter (.csv) plus linked formulas",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "form-completion-estimator",
+      "name": "Intake Form Completion Time & Friction Estimator",
+      "navLabel": "Form Completion Estimator",
+      "navHint": "Minutes, friction and drop-off",
+      "cardTitle": "Intake Form Completion Time & Friction Estimator",
+      "cardDescription": "Estimate how long an intake form takes, how friction grows with required fields, long answers, uploads and logic, and the mobile completion time.",
+      "cardCta": "Time a form",
+      "icon": "clock",
+      "seoTitle": "Client Intake Form Completion Time & Friction Calculator (Free) | IntakeKit",
+      "seoDescription": "Free intake form calculator: enter field count, required fields, long-text questions, file uploads, conditional sections and mobile share to estimate completion time, friction score and abandonment risk.",
+      "eyebrow": "Free form friction tool",
+      "heroTitle": "Intake Form Completion Time & Friction Estimator",
+      "heroLead": "See how long your intake form really takes and where friction builds up.",
+      "metaPills": [
+        "No sign-up",
+        "Required + upload load",
+        "Works on mobile"
+      ],
+      "intro": "A form with twenty fields can look reasonable to the person who wrote it and feel like a job application to the client filling it in. This estimator converts field count, required questions, long text, uploads, conditional logic and mobile use into completion time, a friction score and an estimated drop-off risk.",
+      "formulaTitle": "How form completion time and friction are calculated",
+      "formulaLead": "Each field type has a base time. Required fields, long answers, uploads and conditional sections add friction, and mobile use adds a completion-time multiplier.",
+      "formulas": [
+        {
+          "label": "Base completion seconds",
+          "code": "(Fields × 4) + (Required × 2) + (Long text × 18) + (Uploads × 35) + (Conditional × 10)",
+          "note": "Long text and uploads take far more time than a short name or dropdown."
+        },
+        {
+          "label": "Completion minutes",
+          "code": "Base seconds ÷ 60",
+          "note": "The result assumes a focused desktop user."
+        },
+        {
+          "label": "Friction score",
+          "code": "Required share × 35 + Long-text share × 20 + Uploads × 8 + Conditional × 4 + length and mobile loads",
+          "note": "The score is capped at 100. Higher friction means more hesitation and drop-off."
+        },
+        {
+          "label": "Mobile completion",
+          "code": "Completion minutes × (1 + Mobile share % × 0.25)",
+          "note": "Typing, scrolling and uploads are slower on a phone."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Short fields",
+            "18 fields × 4 sec",
+            "72 sec"
+          ],
+          [
+            "Required fields",
+            "10 required × 2 sec",
+            "20 sec"
+          ],
+          [
+            "Long text",
+            "3 questions × 18 sec",
+            "54 sec"
+          ],
+          [
+            "File uploads",
+            "2 uploads × 35 sec",
+            "70 sec"
+          ],
+          [
+            "Conditional sections",
+            "2 sections × 10 sec",
+            "20 sec"
+          ],
+          [
+            "Base time",
+            "72 + 20 + 54 + 70 + 20",
+            "236 sec"
+          ],
+          [
+            "Completion time",
+            "236 ÷ 60",
+            "3.9 min"
+          ],
+          [
+            "Friction score",
+            "Friction inputs combined",
+            "57 / 100"
+          ]
+        ]
+      },
+      "howToTitle": "How to shorten an intake form without losing what you need",
+      "steps": [
+        "Count the fields and mark which ones are required. Anything required should change the quote, delivery or record.",
+        "Count long-text questions. Each one needs a clear prompt and an example, or clients will write a single word or stall.",
+        "Count file uploads and conditional sections. Both add time and are common points of abandonment on mobile.",
+        "Enter the share of clients who fill the form on a phone. Mobile completion takes longer, especially with uploads.",
+        "Read the friction score and completion time. If the form takes more than five minutes, remove or move non-essential fields to a later step.",
+        "Ask three clients to fill the form while you watch. Note where they pause, scroll back or ask what a question means."
+      ],
+      "notes": [
+        {
+          "heading": "Required fields are a promise",
+          "body": "Every required field tells the client that the answer matters enough to stop the form. If a field is required but rarely used in the quote or the delivery, it is costing completions for no reason. Keep required questions for identity, contact, scope, timing and budget, and let the rest be optional or move them to the kickoff call."
+        },
+        {
+          "heading": "Mobile is where forms lose people",
+          "body": "A form that feels fine on a laptop can be painful on a phone: long text boxes, tiny dropdowns, file uploads and validation errors that clear the page. Test the form on a phone before sending it to clients. Fewer fields, shorter labels and optional uploads do more for completion than a new color scheme."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long should a client intake form take to complete?",
+          "a": "Aim for three to five minutes for a standard service intake. Complex projects can take longer, but a form above seven minutes is usually collecting details that could be asked in a kickoff call or on a shorter follow-up form."
+        },
+        {
+          "q": "Do file uploads increase abandonment?",
+          "a": "Yes, especially on mobile. Uploads add time, require files to be available and can fail on a weak connection. Make uploads optional at intake and ask for files after the quote is accepted when they are truly needed."
+        },
+        {
+          "q": "How many required fields should a form have?",
+          "a": "Keep required fields to the minimum needed to identify the client, understand the request, check fit and contact them. For many service businesses that is 5–8 required fields. Anything else can be optional or asked later."
+        }
+      ],
+      "calc": {
+        "title": "Intake Form Completion Time & Friction Estimator",
+        "subtitle": "Field count, required questions, long text, uploads and mobile share to time and friction.",
+        "kicker": "Form friction",
+        "note": "Test the form on a phone. Uploads and long text are the usual places clients stall.",
+        "presets": [
+          {
+            "key": "service-intake",
+            "label": "Service intake",
+            "values": {
+              "fieldCount": 14,
+              "requiredCount": 8,
+              "longTextCount": 2,
+              "fileUploadCount": 1,
+              "conditionalCount": 1,
+              "mobileSharePct": 55
+            }
+          },
+          {
+            "key": "detailed-brief",
+            "label": "Detailed client brief",
+            "values": {
+              "fieldCount": 28,
+              "requiredCount": 16,
+              "longTextCount": 5,
+              "fileUploadCount": 2,
+              "conditionalCount": 4,
+              "mobileSharePct": 45
+            }
+          },
+          {
+            "key": "event-booking",
+            "label": "Event booking",
+            "values": {
+              "fieldCount": 10,
+              "requiredCount": 5,
+              "longTextCount": 1,
+              "fileUploadCount": 0,
+              "conditionalCount": 2,
+              "mobileSharePct": 70
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "fieldCount",
+            "label": "Total form fields",
+            "type": "number",
+            "default": 18,
+            "min": 1,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "requiredCount",
+            "label": "Required fields",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "longTextCount",
+            "label": "Long-text questions",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "fileUploadCount",
+            "label": "File upload fields",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "conditionalCount",
+            "label": "Conditional sections",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 30,
+            "step": 1
+          },
+          {
+            "key": "mobileSharePct",
+            "label": "Mobile completion share",
+            "type": "range",
+            "default": 55,
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%"
+          }
+        ],
+        "compute": "var fields=Math.max(1,Number(v.fieldCount));var required=Math.min(fields,Math.max(0,Number(v.requiredCount)));var longText=Math.max(0,Number(v.longTextCount));var uploads=Math.max(0,Number(v.fileUploadCount));var conditional=Math.max(0,Number(v.conditionalCount));var mobileShare=Math.min(100,Math.max(0,Number(v.mobileSharePct)));var baseSeconds=fields*4+required*2+longText*18+uploads*35+conditional*10;var completionMinutes=baseSeconds/60;var mobileFactor=1+mobileShare/100*0.25;var mobileMinutes=completionMinutes*mobileFactor;var requiredSharePct=required/fields*100;var longTextSharePct=Math.min(100,longText/fields*100);var lengthLoad=fields>20?12:(fields>15?6:0);var frictionScore=Math.min(100,requiredSharePct*0.35+longTextSharePct*0.20+uploads*8+conditional*4+lengthLoad+mobileShare/100*10);var abandonRiskPct=Math.min(60,Math.max(2,frictionScore*0.42));return {completionMinutes:completionMinutes,mobileMinutes:mobileMinutes,frictionScore:frictionScore,abandonRiskPct:abandonRiskPct,baseSeconds:baseSeconds,requiredSharePct:requiredSharePct,longTextSharePct:longTextSharePct,uploadSeconds:uploads*35,conditionalSeconds:conditional*10,mobileFactor:mobileFactor};",
+        "results": [
+          {
+            "key": "completionMinutes",
+            "label": "Completion time",
+            "format": "number",
+            "digits": 2,
+            "sub": "Estimated minutes on desktop"
+          },
+          {
+            "key": "mobileMinutes",
+            "label": "Mobile completion time",
+            "format": "number",
+            "digits": 2,
+            "sub": "Adjusted for the mobile share"
+          },
+          {
+            "key": "frictionScore",
+            "label": "Friction score",
+            "format": "number",
+            "digits": 0,
+            "sub": "Out of 100; higher means more hesitation"
+          },
+          {
+            "key": "abandonRiskPct",
+            "label": "Estimated drop-off risk",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Planning estimate from the friction score"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseSeconds",
+            "label": "Base completion seconds",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "requiredSharePct",
+            "label": "Required field share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "longTextSharePct",
+            "label": "Long-text field share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "uploadSeconds",
+            "label": "Upload time",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "conditionalSeconds",
+            "label": "Conditional logic time",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "mobileFactor",
+            "label": "Mobile time multiplier",
+            "format": "number",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.completionMinutes > 5",
+            "level": "warn",
+            "text": "The form takes more than five minutes. Move non-essential questions to a follow-up or ask them on the kickoff call."
+          },
+          {
+            "when": "v.requiredCount > v.fieldCount * 0.75",
+            "level": "info",
+            "text": "More than three quarters of the fields are required. Check that each one changes the quote, delivery or record."
+          },
+          {
+            "when": "v.fileUploadCount > 0 && v.mobileSharePct >= 60",
+            "level": "warn",
+            "text": "Uploads plus a high mobile share is a common drop-off point. Make uploads optional at intake and collect files after acceptance."
+          },
+          {
+            "when": "m.frictionScore > 0",
+            "level": "ok",
+            "text": "Watch three clients fill the form. The moment they pause or ask what a label means is the field to fix first."
+          }
+        ],
+        "copy": {
+          "title": "INTAKEKIT — FORM COMPLETION ESTIMATE",
+          "lines": [
+            "Form: {fieldCount} fields · {requiredCount} required · {longTextCount} long text · {fileUploadCount} uploads · {conditionalCount} conditional sections",
+            "Base time: {baseSeconds} sec ({completionMinutes} min on desktop) · mobile share: {mobileSharePct}% · mobile time: {mobileMinutes} min",
+            "Shares: required {requiredSharePct}% · long text {longTextSharePct}% · uploads {uploadSeconds} sec · logic {conditionalSeconds} sec",
+            "Friction score: {frictionScore}/100 · estimated drop-off risk: {abandonRiskPct}"
+          ],
+          "footer": "Test the live form on a phone. Remove or defer any field that does not change the quote, the delivery or the record."
+        }
+      }
+    },
+    {
+      "slug": "file-naming-generator",
+      "name": "Client Record File-Naming Convention Generator",
+      "navLabel": "File Naming Generator",
+      "navHint": "Date, client, project, version",
+      "cardTitle": "Client Record File-Naming Convention Generator",
+      "cardDescription": "Generate consistent client file names from date, client code, project, document type, version and status with a matching folder path.",
+      "cardCta": "Build a file name",
+      "icon": "hash",
+      "seoTitle": "Client File-Naming Convention Generator (Free) | IntakeKit",
+      "seoDescription": "Free file naming generator: enter client and project numbers, document type, date style, separator, version and status to get a consistent file name, folder path, token count and name length.",
+      "eyebrow": "Free naming tool",
+      "heroTitle": "Client Record File-Naming Convention Generator",
+      "heroLead": "Turn client, project, document, version and status into one file name everyone can read.",
+      "metaPills": [
+        "No sign-up",
+        "Version + status tokens",
+        "Works on mobile"
+      ],
+      "intro": "File names fail when they depend on memory: final_v2.pdf, client-doc-new.docx and scan_0043.pdf all mean something to one person and nothing to the next. This generator builds a repeatable name from date, client code, project, document type, version and status, and shows the folder path the file belongs in.",
+      "formulaTitle": "How the file name is generated",
+      "formulaLead": "The generator joins a small set of ordered tokens with a separator. Each token has one job so the name stays sortable and readable.",
+      "formulas": [
+        {
+          "label": "Date token",
+          "code": "YYYY-MM-DD or YYYYMMDD",
+          "note": "A leading date sorts files chronologically and avoids the final_v2 problem."
+        },
+        {
+          "label": "Client and project tokens",
+          "code": "C0000 and P00",
+          "note": "Client and project numbers keep names short and match the folder tree."
+        },
+        {
+          "label": "Document, version and status",
+          "code": "Brief · v02 · Approved",
+          "note": "Version is a two-digit number. Status tells the reader whether the file is safe to use."
+        },
+        {
+          "label": "Full file name",
+          "code": "Date + Client + Project + Document + Version + Status",
+          "note": "Join with one separator and finish with the file extension."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Date",
+            "Year-month-day",
+            "2026-05-12"
+          ],
+          [
+            "Client code",
+            "C plus four digits",
+            "C1042"
+          ],
+          [
+            "Project",
+            "P plus two digits",
+            "P17"
+          ],
+          [
+            "Document",
+            "Controlled document type",
+            "Brief"
+          ],
+          [
+            "Version",
+            "v plus two digits",
+            "v02"
+          ],
+          [
+            "Status",
+            "Draft, Review, Approved or Final",
+            "Approved"
+          ],
+          [
+            "Separator",
+            "Underscore or dash",
+            "_"
+          ],
+          [
+            "Full name",
+            "Join tokens",
+            "2026-05-12_C1042_P17_Brief_v02_Approved.pdf"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a file naming convention people follow",
+      "steps": [
+        "Choose a client code format. A letter plus a number, such as C1042, is short and easy to match to the folder tree.",
+        "Decide the date style. YYYY-MM-DD sorts well and is unambiguous; YYYYMMDD is shorter but harder to scan.",
+        "Limit document types to a short list: Brief, Contract, Invoice, Feedback, Handoff and Approval are enough for most small businesses.",
+        "Include a version number on anything that changes and a status token so a draft is never mistaken for a final file.",
+        "Pick one separator and keep it. Underscores read well in links; dashes are easier to click in some chat tools.",
+        "Generate five real examples and open them on a phone and a laptop. If a name wraps badly or is hard to read, shorten the token list."
+      ],
+      "notes": [
+        {
+          "heading": "A file name is a small interface",
+          "body": "Clients, colleagues and future-you all read the file name before opening the file. A name that starts with the date and includes the client, project and document type answers three questions at once: when, whose and what. Version and status answer the fourth: is this the one I should use?"
+        },
+        {
+          "heading": "Do not let the file name repeat the folder",
+          "body": "If the file is already inside C1042_SpringLaunch/02_Contracts, the name does not need to repeat every folder word. Keep the client code and project code in the file name so it still makes sense when it is downloaded, emailed or moved, but avoid turning the name into a paragraph."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the best file naming convention for client records?",
+          "a": "A practical pattern is date, client code, project code, document type, version and status, joined with one separator. For example: 2026-05-12_C1042_P17_Brief_v02_Approved.pdf. The exact tokens can change, but the order and meaning should stay consistent."
+        },
+        {
+          "q": "Should the date be at the start or the end of the file name?",
+          "a": "Put the date at the start when you want files to sort chronologically in a folder or a file list. Put it at the end only if the document type is the main way people search. Most client record systems work better with the date first."
+        },
+        {
+          "q": "How should versions be named?",
+          "a": "Use a two-digit version such as v01, v02 and v03. Avoid final, final2 and latest, which are impossible to sort and easy to misread. A status token such as Draft, Review, Approved or Final tells the reader whether the version is safe to use."
+        }
+      ],
+      "calc": {
+        "title": "Client Record File-Naming Convention Generator",
+        "subtitle": "Client, project, document, date, version and status to a repeatable file name.",
+        "kicker": "File naming",
+        "note": "Use one separator and one token order across the business. Match the client and project codes to the folder map.",
+        "presets": [
+          {
+            "key": "studio-brief",
+            "label": "Studio brief",
+            "values": {
+              "clientNumber": 1042,
+              "projectNumber": 17,
+              "docType": "brief",
+              "dateStyle": "dash",
+              "separator": "underscore",
+              "includeVersion": true,
+              "versionNumber": 2,
+              "includeStatus": true,
+              "status": "approved"
+            }
+          },
+          {
+            "key": "contract",
+            "label": "Client contract",
+            "values": {
+              "clientNumber": 1058,
+              "projectNumber": 4,
+              "docType": "contract",
+              "dateStyle": "compact",
+              "separator": "underscore",
+              "includeVersion": true,
+              "versionNumber": 1,
+              "includeStatus": true,
+              "status": "final"
+            }
+          },
+          {
+            "key": "feedback",
+            "label": "Project feedback",
+            "values": {
+              "clientNumber": 1061,
+              "projectNumber": 9,
+              "docType": "feedback",
+              "dateStyle": "dash",
+              "separator": "dash",
+              "includeVersion": true,
+              "versionNumber": 3,
+              "includeStatus": false,
+              "status": "review"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "clientNumber",
+            "label": "Client number",
+            "type": "number",
+            "default": 1042,
+            "min": 1,
+            "max": 9999,
+            "step": 1
+          },
+          {
+            "key": "projectNumber",
+            "label": "Project number",
+            "type": "number",
+            "default": 17,
+            "min": 1,
+            "max": 999,
+            "step": 1
+          },
+          {
+            "key": "docType",
+            "label": "Document type",
+            "type": "select",
+            "default": "brief",
+            "options": [
+              {
+                "value": "brief",
+                "label": "Brief"
+              },
+              {
+                "value": "contract",
+                "label": "Contract"
+              },
+              {
+                "value": "invoice",
+                "label": "Invoice"
+              },
+              {
+                "value": "feedback",
+                "label": "Feedback"
+              },
+              {
+                "value": "handoff",
+                "label": "Handoff"
+              },
+              {
+                "value": "approval",
+                "label": "Approval"
+              }
+            ]
+          },
+          {
+            "key": "dateStyle",
+            "label": "Date style",
+            "type": "select",
+            "default": "dash",
+            "options": [
+              {
+                "value": "dash",
+                "label": "YYYY-MM-DD"
+              },
+              {
+                "value": "compact",
+                "label": "YYYYMMDD"
+              },
+              {
+                "value": "none",
+                "label": "No date"
+              }
+            ]
+          },
+          {
+            "key": "separator",
+            "label": "Separator",
+            "type": "select",
+            "default": "underscore",
+            "options": [
+              {
+                "value": "underscore",
+                "label": "Underscore (_)"
+              },
+              {
+                "value": "dash",
+                "label": "Dash (-)"
+              }
+            ]
+          },
+          {
+            "key": "includeVersion",
+            "label": "Include version",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "versionNumber",
+            "label": "Version number",
+            "type": "number",
+            "default": 2,
+            "min": 1,
+            "max": 99,
+            "step": 1
+          },
+          {
+            "key": "includeStatus",
+            "label": "Include status",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "status",
+            "label": "Status",
+            "type": "select",
+            "default": "approved",
+            "options": [
+              {
+                "value": "draft",
+                "label": "Draft"
+              },
+              {
+                "value": "review",
+                "label": "Review"
+              },
+              {
+                "value": "approved",
+                "label": "Approved"
+              },
+              {
+                "value": "final",
+                "label": "Final"
+              }
+            ]
+          }
+        ],
+        "compute": "var clientNumber=Math.max(1,Math.round(Number(v.clientNumber)));var projectNumber=Math.max(1,Math.round(Number(v.projectNumber)));var docMap={brief:'Brief',contract:'Contract',invoice:'Invoice',feedback:'Feedback',handoff:'Handoff',approval:'Approval'};var doc=docMap[v.docType]||'Document';var statusMap={draft:'Draft',review:'Review',approved:'Approved',final:'Final'};var status=statusMap[v.status]||'Draft';var sep=v.separator==='dash'?'-':'_';var now=new Date();var yyyy=String(now.getFullYear());var mm=String(now.getMonth()+1).padStart(2,'0');var dd=String(now.getDate()).padStart(2,'0');var dateToken=v.dateStyle==='none'?'':(v.dateStyle==='compact'?yyyy+mm+dd:yyyy+'-'+mm+'-'+dd);var clientToken='C'+String(clientNumber).padStart(4,'0');var projectToken='P'+String(projectNumber).padStart(2,'0');var versionToken=v.includeVersion?'v'+String(Math.max(1,Math.round(Number(v.versionNumber)))).padStart(2,'0'):'';var statusToken=v.includeStatus?status:'';var parts=[dateToken,clientToken,projectToken,doc,versionToken,statusToken].filter(function(item){return item;});var suggestedName=parts.join(sep)+'.pdf';var folderMap={brief:'01_Brief',contract:'02_Contracts',invoice:'03_Billing',feedback:'04_Feedback',handoff:'05_Handoff',approval:'06_Approvals'};var folderPath='Clients/'+clientToken+'_'+projectToken+'/'+folderMap[v.docType];return {suggestedName:suggestedName,folderPath:folderPath,tokenCount:parts.length,nameLength:suggestedName.length,dateToken:dateToken,clientToken:clientToken,projectToken:projectToken,docToken:doc,versionToken:versionToken,statusToken:statusToken};",
+        "results": [
+          {
+            "key": "suggestedName",
+            "label": "File name",
+            "format": "text",
+            "sub": "Ordered tokens with one separator"
+          },
+          {
+            "key": "folderPath",
+            "label": "Folder path",
+            "format": "text",
+            "sub": "Matches the client and document type"
+          },
+          {
+            "key": "tokenCount",
+            "label": "Tokens used",
+            "format": "integer",
+            "sub": "Date, client, project, document, version and status"
+          },
+          {
+            "key": "nameLength",
+            "label": "Name length",
+            "format": "integer",
+            "sub": "Characters including extension"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "dateToken",
+            "label": "Date token",
+            "format": "text"
+          },
+          {
+            "key": "clientToken",
+            "label": "Client token",
+            "format": "text"
+          },
+          {
+            "key": "projectToken",
+            "label": "Project token",
+            "format": "text"
+          },
+          {
+            "key": "docToken",
+            "label": "Document token",
+            "format": "text"
+          },
+          {
+            "key": "versionToken",
+            "label": "Version token",
+            "format": "text"
+          },
+          {
+            "key": "statusToken",
+            "label": "Status token",
+            "format": "text"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.nameLength > 60",
+            "level": "info",
+            "text": "The name is over 60 characters. Shorten the project code or drop a token so it stays readable in links and file lists."
+          },
+          {
+            "when": "v.includeStatus !== true",
+            "level": "info",
+            "text": "Without a status token, a draft and an approved file can look the same. Add a status when documents move through review."
+          },
+          {
+            "when": "v.includeVersion !== true",
+            "level": "info",
+            "text": "Version is off. Use a version token on anything that can change, and keep the old version until the new one is approved."
+          },
+          {
+            "when": "m.tokenCount > 0",
+            "level": "ok",
+            "text": "Lock this token order across the business. A naming convention works when every file uses the same pattern."
+          }
+        ],
+        "copy": {
+          "title": "INTAKEKIT — FILE NAMING CONVENTION",
+          "lines": [
+            "Tokens: {dateToken} · {clientToken} · {projectToken} · {docToken} · {versionToken} · {statusToken}",
+            "Suggested file name: {suggestedName}",
+            "Folder path: {folderPath}",
+            "Tokens used: {tokenCount} · name length: {nameLength} characters"
+          ],
+          "footer": "Use the same token order and separator on every client file. Match the client code to the folder map."
+        }
+      }
+    },
+    {
+      "slug": "form-field-audit",
+      "name": "Intake Form Essential-Fields Audit Scorer",
+      "navLabel": "Form Field Audit",
+      "navHint": "Score, missing fields and trim list",
+      "cardTitle": "Intake Form Essential-Fields Audit Scorer",
+      "cardDescription": "Audit an intake form for essential fields, field count, required ratio and trim candidates, and get a readiness score out of 100.",
+      "cardCta": "Audit a form",
+      "icon": "scale",
+      "seoTitle": "Intake Form Essential-Fields Audit Scorer (Free) | IntakeKit",
+      "seoDescription": "Free intake form audit: enter total and required fields plus essential sections such as goal, timeline, budget, files, consent and decision-maker to get a readiness score, missing essentials and trim count.",
+      "eyebrow": "Free form audit tool",
+      "heroTitle": "Intake Form Essential-Fields Audit Scorer",
+      "heroLead": "Score an intake form for the questions that matter and the fields that are just clutter.",
+      "metaPills": [
+        "No sign-up",
+        "6 essential checks",
+        "Works on mobile"
+      ],
+      "intro": "An intake form can be short and still miss the one question that makes the project run. Or it can be long and collect facts nobody uses. This audit scores six essential sections, compares field count with a sensible range and checks the required-field ratio, then lists the fields that can be trimmed or moved to a later step.",
+      "formulaTitle": "How the intake form audit is scored",
+      "formulaLead": "Six essential sections are worth 14 points each. Field count and required-field ratio add fit points, giving a total out of 100.",
+      "formulas": [
+        {
+          "label": "Essential section score",
+          "code": "Essential sections present × 14",
+          "note": "Goal, timeline, budget, files, consent and decision-maker are the six checks."
+        },
+        {
+          "label": "Field count fit",
+          "code": "10 if fields ≤ 15, 6 if ≤ 22, 3 if ≤ 28, else 0",
+          "note": "Longer forms are not automatically worse, but they need a clear reason for every extra field."
+        },
+        {
+          "label": "Required ratio fit",
+          "code": "6 if required share ≤ 65%, else 2",
+          "note": "A form where most fields are required leaves little room for optional context."
+        },
+        {
+          "label": "Audit score",
+          "code": "Essential score + Field fit + Required fit (max 100)",
+          "note": "A high score means the form covers the essentials without bloating."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Essential sections",
+            "Goal, timeline, budget and three more",
+            "5 of 6"
+          ],
+          [
+            "Essential score",
+            "5 × 14",
+            "70"
+          ],
+          [
+            "Field count",
+            "18 fields",
+            "6 fit points"
+          ],
+          [
+            "Required share",
+            "10 ÷ 18",
+            "55.6%"
+          ],
+          [
+            "Required fit",
+            "55.6% ≤ 65%",
+            "6 points"
+          ],
+          [
+            "Audit score",
+            "70 + 6 + 6",
+            "82 / 100"
+          ],
+          [
+            "Optional fields",
+            "18 − 10",
+            "8 optional"
+          ],
+          [
+            "Trim candidates",
+            "Fields above a 20-field target",
+            "0"
+          ]
+        ]
+      },
+      "howToTitle": "How to audit an intake form before sending it",
+      "steps": [
+        "Count all fields and all required fields. If more than two thirds are required, check whether each one truly changes the quote, delivery or record.",
+        "Mark whether the form asks for the goal, timeline, budget, files, consent and the decision-maker.",
+        "Score the form. A missing essential section matters more than an extra optional field.",
+        "List the optional fields and ask who uses each answer. Remove fields that no one reads or acts on.",
+        "Move detailed questions to a follow-up form or the kickoff call. Keep the first form short enough to finish in a few minutes.",
+        "Ask two recent clients what confused them. The wording of a field causes more drop-off than the number of fields alone."
+      ],
+      "notes": [
+        {
+          "heading": "Essential does not mean required",
+          "body": "A section can be essential to the project and still be optional on the first form. Consent and decision-maker are essential, but they can be a single checkbox and a name. Budget may be essential for qualification, but a range dropdown is easier than a single number. The audit checks that the section exists, not that every field inside it is mandatory."
+        },
+        {
+          "heading": "Field count is a proxy for trust",
+          "body": "Every extra field asks the client to trust you with another piece of information before they have spoken to a person. A short first form is easier to start, which is why it collects more complete answers than a long form that people abandon. Collect the minimum needed to qualify and plan, then earn the rest."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What fields should every client intake form include?",
+          "a": "At minimum, a way to identify and contact the client, the goal or request, timing, budget range, the decision-maker, consent to store the information and an optional place to upload files. The exact labels can change with your service."
+        },
+        {
+          "q": "Is a shorter intake form always better?",
+          "a": "Shorter is better only when it still collects what you need to quote and deliver. A form that is too short leads to five follow-up emails and a vague scope. Use the audit score to balance essential coverage with field count."
+        },
+        {
+          "q": "What should I do with fields that are not essential?",
+          "a": "Move them to a follow-up form, ask them on the kickoff call or delete them. If a field has not been used in the last ten client records, it is a strong candidate to remove."
+        }
+      ],
+      "calc": {
+        "title": "Intake Form Essential-Fields Audit Scorer",
+        "subtitle": "Field count, required ratio and six essentials to a readiness score.",
+        "kicker": "Form audit",
+        "note": "A high score means the form covers the essentials without asking for everything at once.",
+        "presets": [
+          {
+            "key": "clean-intake",
+            "label": "Clean 13-field intake",
+            "values": {
+              "totalFields": 13,
+              "requiredFields": 7,
+              "hasGoal": true,
+              "hasTimeline": true,
+              "hasBudget": true,
+              "hasFiles": true,
+              "hasConsent": true,
+              "hasDecisionMaker": true
+            }
+          },
+          {
+            "key": "weak-intake",
+            "label": "Missing essentials",
+            "values": {
+              "totalFields": 24,
+              "requiredFields": 16,
+              "hasGoal": true,
+              "hasTimeline": false,
+              "hasBudget": false,
+              "hasFiles": false,
+              "hasConsent": true,
+              "hasDecisionMaker": true
+            }
+          },
+          {
+            "key": "messy-form",
+            "label": "Overlong legacy form",
+            "values": {
+              "totalFields": 31,
+              "requiredFields": 22,
+              "hasGoal": true,
+              "hasTimeline": true,
+              "hasBudget": false,
+              "hasFiles": true,
+              "hasConsent": false,
+              "hasDecisionMaker": false
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "totalFields",
+            "label": "Total fields",
+            "type": "number",
+            "default": 18,
+            "min": 1,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "requiredFields",
+            "label": "Required fields",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "hasGoal",
+            "label": "Asks for the goal or request",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "hasTimeline",
+            "label": "Asks for timeline or deadline",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "hasBudget",
+            "label": "Asks for a budget range",
+            "type": "checkbox",
+            "default": false
+          },
+          {
+            "key": "hasFiles",
+            "label": "Allows file uploads",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "hasConsent",
+            "label": "Includes consent to store details",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "hasDecisionMaker",
+            "label": "Identifies the decision-maker",
+            "type": "checkbox",
+            "default": true
+          }
+        ],
+        "compute": "var total=Math.max(1,Number(v.totalFields));var required=Math.min(total,Math.max(0,Number(v.requiredFields)));var essentials=0;if(v.hasGoal){essentials++;}if(v.hasTimeline){essentials++;}if(v.hasBudget){essentials++;}if(v.hasFiles){essentials++;}if(v.hasConsent){essentials++;}if(v.hasDecisionMaker){essentials++;}var baseScore=essentials*14;var fieldFit=total<=15?10:(total<=22?6:(total<=28?3:0));var requiredSharePct=required/total*100;var requiredFit=requiredSharePct<=65?6:2;var auditScore=Math.min(100,baseScore+fieldFit+requiredFit);var missingEssentials=6-essentials;var trimCount=Math.max(0,total-(12+essentials*2));var optionalCount=total-required;return {auditScore:auditScore,missingEssentials:missingEssentials,requiredSharePct:requiredSharePct,trimCount:trimCount,essentialsPresent:essentials,baseScore:baseScore,fieldFit:fieldFit,requiredFit:requiredFit,optionalCount:optionalCount,totalFields:total};",
+        "results": [
+          {
+            "key": "auditScore",
+            "label": "Audit score",
+            "format": "number",
+            "digits": 0,
+            "sub": "Out of 100 across essentials and fit"
+          },
+          {
+            "key": "missingEssentials",
+            "label": "Missing essentials",
+            "format": "integer",
+            "sub": "Sections not yet on the form"
+          },
+          {
+            "key": "requiredSharePct",
+            "label": "Required field share",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Required fields divided by total fields"
+          },
+          {
+            "key": "trimCount",
+            "label": "Trim candidates",
+            "format": "integer",
+            "sub": "Fields above a lean form target"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseScore",
+            "label": "Essential section score",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "fieldFit",
+            "label": "Field count fit",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "requiredFit",
+            "label": "Required ratio fit",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "auditScore",
+            "label": "Audit score",
+            "format": "number",
+            "digits": 0
+          },
+          {
+            "key": "optionalCount",
+            "label": "Optional fields",
+            "format": "integer"
+          },
+          {
+            "key": "missingEssentials",
+            "label": "Missing essentials",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.missingEssentials > 0",
+            "level": "warn",
+            "text": "One or more essential sections are missing. Add the missing question before worrying about optional fields."
+          },
+          {
+            "when": "v.requiredFields > v.totalFields * 0.65",
+            "level": "info",
+            "text": "More than 65% of fields are required. Make lower-value questions optional or move them to a follow-up step."
+          },
+          {
+            "when": "m.trimCount > 0",
+            "level": "info",
+            "text": "There are fields above a lean form target. Check whether each one changes the quote, delivery or record; remove the rest."
+          },
+          {
+            "when": "m.auditScore >= 80",
+            "level": "ok",
+            "text": "The form covers the essentials with a sensible field count. Test the wording on three real clients before locking it."
+          }
+        ],
+        "copy": {
+          "title": "INTAKEKIT — FORM FIELD AUDIT",
+          "lines": [
+            "Form: {totalFields} fields · {requiredFields} required · required share {requiredSharePct}%",
+            "Essentials: {essentialsPresent} of 6 · missing: {missingEssentials} · base score: {baseScore}/84",
+            "Fit: field count {fieldFit} · required ratio {requiredFit} · audit score: {auditScore}/100",
+            "Optional fields: {optionalCount} · trim candidates: {trimCount}"
+          ],
+          "footer": "A missing essential matters more than an extra optional field. Test the final wording with three real clients."
+        }
+      }
+    },
+    {
+      "slug": "folder-structure-builder",
+      "name": "Small-Business Client Folder Hierarchy Builder",
+      "navLabel": "Folder Structure Builder",
+      "navHint": "Folders, files and path depth",
+      "cardTitle": "Small-Business Client Folder Hierarchy Builder",
+      "cardDescription": "Plan a client folder hierarchy and estimate total folders, files, folders per client and path depth from clients, projects and document rules.",
+      "cardCta": "Map folders",
+      "icon": "sheet",
+      "seoTitle": "Small-Business Client Folder Hierarchy Builder (Free) | IntakeKit",
+      "seoDescription": "Free client folder structure calculator: enter active clients, projects per client, documents per project, archive years, template style and depth to estimate total folders, files and folders per client.",
+      "eyebrow": "Free folder planning tool",
+      "heroTitle": "Small-Business Client Folder Hierarchy Builder",
+      "heroLead": "Size a client folder system before you create hundreds of folders by hand.",
+      "metaPills": [
+        "No sign-up",
+        "Archive + templates",
+        "Works on mobile"
+      ],
+      "intro": "A folder structure either makes client records easy to find or turns into a maze of duplicate names. This planner estimates how many client, project, document, archive and template folders a system needs, how many files it will hold and how deep the path goes. Use it to choose a structure that a small team can actually maintain.",
+      "formulaTitle": "How the folder hierarchy is sized",
+      "formulaLead": "Each client gets a folder. Each project gets a folder and a set of document folders based on the template style. Archive and template folders are added where selected.",
+      "formulas": [
+        {
+          "label": "Client folders",
+          "code": "Active clients",
+          "note": "One folder per active client, named with the client code and name."
+        },
+        {
+          "label": "Project folders",
+          "code": "Active clients × Projects per client",
+          "note": "Projects sit inside the client folder so the client is always the top level."
+        },
+        {
+          "label": "Document folders",
+          "code": "Project folders × Document folders per project",
+          "note": "Client-first uses four, project-first five and date-first three in this planner."
+        },
+        {
+          "label": "Total folders",
+          "code": "Client + Project + Document + Archive + Template folders",
+          "note": "Archive folders hold closed clients; template folders hold the reusable skeleton."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Client folders",
+            "22 active clients",
+            "22"
+          ],
+          [
+            "Project folders",
+            "22 × 3 projects",
+            "66"
+          ],
+          [
+            "Document folders",
+            "66 × 4 per project",
+            "264"
+          ],
+          [
+            "Archive folders",
+            "22 closed-client archive folders",
+            "22"
+          ],
+          [
+            "Template folders",
+            "3 reusable templates",
+            "3"
+          ],
+          [
+            "Total folders",
+            "22 + 66 + 264 + 22 + 3",
+            "377"
+          ],
+          [
+            "Total files",
+            "66 × 9 documents",
+            "594"
+          ],
+          [
+            "Folders per client",
+            "1 + 3 + 12 + 1",
+            "17"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a client folder structure that lasts",
+      "steps": [
+        "Choose the top-level order. Client-first works for most service businesses; project-first suits agencies; date-first suits high-volume, short-cycle work.",
+        "Decide how many document folders each project needs. Four to five is usually enough: brief, contracts, work, feedback and handoff.",
+        "Set a naming rule for client and project folders that matches the file naming convention. Use the same client code everywhere.",
+        "Add an archive for closed clients. Keep it at the same level as active clients so records are moved, not deleted.",
+        "Keep the path shallow. Four levels is easy to navigate in a shared link and still fits in most backup and sync tools.",
+        "Create one template folder and copy it for new clients. A template keeps the structure consistent without anyone rebuilding it."
+      ],
+      "notes": [
+        {
+          "heading": "Client-first is easier to hand off",
+          "body": "When the client is the top folder, anyone who needs a document starts with the client name and works down. Project-first structures are efficient for a studio that thinks in projects, but they make client-wide searches harder. Date-first structures are useful for high-volume work but put the client name lower in the path. Choose one and use it for every client."
+        },
+        {
+          "heading": "Archive, do not delete",
+          "body": "A closed client folder can still be needed for a repeat job, a tax question or a dispute. Move it to an archive with the same naming convention and a retention date. Deleting a folder saves a small amount of storage and loses the history that makes the next job faster."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many folders should a small business have per client?",
+          "a": "It depends on projects and document types. A solo consultant with one project and four document folders might have seven folders per client. A studio with three projects and four folders per project has around 17. Keep the structure stable so people learn where things live."
+        },
+        {
+          "q": "Should clients or projects be the top-level folder?",
+          "a": "Client-first works best for most small service businesses because it matches how clients and invoices are organized. Project-first can work for a studio with many one-off projects per client. Pick one top level and do not mix the two."
+        },
+        {
+          "q": "How deep should a client folder hierarchy be?",
+          "a": "Three or four levels is a practical maximum: root, client, project and document type. Deeper paths are harder to browse, break in shared links and take longer to click through. If a folder needs another level, consider whether two folders should be merged."
+        }
+      ],
+      "calc": {
+        "title": "Small-Business Client Folder Hierarchy Builder",
+        "subtitle": "Clients, projects, document folders, archive and templates to a folder count.",
+        "kicker": "Folder plan",
+        "note": "Four levels is a practical maximum: root, client, project, document type.",
+        "presets": [
+          {
+            "key": "design-studio",
+            "label": "Design studio",
+            "values": {
+              "activeClients": 22,
+              "projectsPerClient": 3,
+              "docsPerProject": 9,
+              "archiveYears": 5,
+              "templateStyle": "client-first",
+              "includeArchive": true,
+              "includeTemplates": true,
+              "maxDepth": 4
+            }
+          },
+          {
+            "key": "bookkeeping",
+            "label": "Bookkeeping practice",
+            "values": {
+              "activeClients": 48,
+              "projectsPerClient": 1,
+              "docsPerProject": 12,
+              "archiveYears": 7,
+              "templateStyle": "client-first",
+              "includeArchive": true,
+              "includeTemplates": true,
+              "maxDepth": 4
+            }
+          },
+          {
+            "key": "consulting",
+            "label": "Consulting solo",
+            "values": {
+              "activeClients": 12,
+              "projectsPerClient": 2,
+              "docsPerProject": 6,
+              "archiveYears": 3,
+              "templateStyle": "project-first",
+              "includeArchive": false,
+              "includeTemplates": false,
+              "maxDepth": 3
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "activeClients",
+            "label": "Active clients",
+            "type": "number",
+            "default": 24,
+            "min": 1,
+            "max": 1000,
+            "step": 1
+          },
+          {
+            "key": "projectsPerClient",
+            "label": "Projects per client",
+            "type": "number",
+            "default": 3,
+            "min": 1,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "docsPerProject",
+            "label": "Documents per project",
+            "type": "number",
+            "default": 8,
+            "min": 1,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "archiveYears",
+            "label": "Archive retention years",
+            "type": "number",
+            "default": 5,
+            "min": 1,
+            "max": 20,
+            "step": 1,
+            "unit": "yrs"
+          },
+          {
+            "key": "templateStyle",
+            "label": "Folder template style",
+            "type": "select",
+            "default": "client-first",
+            "options": [
+              {
+                "value": "client-first",
+                "label": "Client-first (4 document folders)"
+              },
+              {
+                "value": "project-first",
+                "label": "Project-first (5 document folders)"
+              },
+              {
+                "value": "date-first",
+                "label": "Date-first (3 document folders)"
+              }
+            ]
+          },
+          {
+            "key": "includeArchive",
+            "label": "Include closed-client archive",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "includeTemplates",
+            "label": "Include reusable template folders",
+            "type": "checkbox",
+            "default": true
+          },
+          {
+            "key": "maxDepth",
+            "label": "Maximum path depth",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 8,
+            "step": 1,
+            "unit": "levels"
+          }
+        ],
+        "compute": "var clients=Math.max(1,Math.round(Number(v.activeClients)));var projects=Math.max(1,Math.round(Number(v.projectsPerClient)));var docs=Math.max(1,Math.round(Number(v.docsPerProject)));var years=Math.max(1,Number(v.archiveYears));var styleMap={'client-first':4,'project-first':5,'date-first':3};var docPerProject=styleMap[v.templateStyle]||4;var clientFolders=clients;var projectFolders=clients*projects;var docFolders=projectFolders*docPerProject;var archiveFolders=v.includeArchive?clients:0;var templateFolders=v.includeTemplates?3:0;var totalFolders=clientFolders+projectFolders+docFolders+archiveFolders+templateFolders;var totalFiles=projectFolders*docs;var foldersPerClient=1+projects+projects*docPerProject+(v.includeArchive?1:0);var pathDepth=Math.max(1,Math.round(Number(v.maxDepth)));return {totalFolders:totalFolders,totalFiles:totalFiles,foldersPerClient:foldersPerClient,pathDepth:pathDepth,clientFolders:clientFolders,projectFolders:projectFolders,docFolders:docFolders,archiveFolders:archiveFolders,templateFolders:templateFolders,archiveYears:years};",
+        "results": [
+          {
+            "key": "totalFolders",
+            "label": "Total folders",
+            "format": "integer",
+            "sub": "Client, project, document, archive and template folders"
+          },
+          {
+            "key": "totalFiles",
+            "label": "Estimated files",
+            "format": "integer",
+            "sub": "Projects multiplied by documents per project"
+          },
+          {
+            "key": "foldersPerClient",
+            "label": "Folders per client",
+            "format": "integer",
+            "sub": "Average folders for one active client"
+          },
+          {
+            "key": "pathDepth",
+            "label": "Path depth",
+            "format": "integer",
+            "sub": "Levels from root to document folder"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "clientFolders",
+            "label": "Client folders",
+            "format": "integer"
+          },
+          {
+            "key": "projectFolders",
+            "label": "Project folders",
+            "format": "integer"
+          },
+          {
+            "key": "docFolders",
+            "label": "Document folders",
+            "format": "integer"
+          },
+          {
+            "key": "archiveFolders",
+            "label": "Archive folders",
+            "format": "integer"
+          },
+          {
+            "key": "templateFolders",
+            "label": "Template folders",
+            "format": "integer"
+          },
+          {
+            "key": "totalFolders",
+            "label": "Total folders",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.maxDepth > 4",
+            "level": "info",
+            "text": "A path deeper than four levels gets slow to browse and breaks in some shared links. Merge document folders before adding another level."
+          },
+          {
+            "when": "m.totalFolders > 500",
+            "level": "info",
+            "text": "More than 500 folders is a lot to maintain by hand. Create one template and copy it, or use a script or document system to generate client folders."
+          },
+          {
+            "when": "v.includeArchive && v.archiveYears < 3",
+            "level": "info",
+            "text": "Check whether your contracts, tax rules or insurer require records to be kept longer than the archive retention you selected."
+          },
+          {
+            "when": "m.totalFolders > 0",
+            "level": "ok",
+            "text": "Lock the top-level order and template once, then copy it for every new client so the structure stays consistent."
+          }
+        ],
+        "copy": {
+          "title": "INTAKEKIT — CLIENT FOLDER PLAN",
+          "lines": [
+            "Clients: {activeClients} active · {projectsPerClient} projects each · {docsPerProject} documents per project",
+            "Template: {templateStyle} · archive: {includeArchive} ({archiveYears} years) · templates: {includeTemplates}",
+            "Folders: {clientFolders} client + {projectFolders} project + {docFolders} document + {archiveFolders} archive + {templateFolders} template = {totalFolders} total",
+            "Files: {totalFiles} estimated · folders per client: {foldersPerClient} · path depth: {pathDepth}"
+          ],
+          "footer": "Keep the path at four levels or less and copy one template for each new client so the folder tree stays consistent."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "client intake form template",
+    "client file naming convention",
+    "small business client folder structure",
+    "intake form completion time calculator",
+    "client onboarding form checklist",
+    "file naming convention template",
+    "client records organization template",
+    "intake form field audit",
+    "feedback form template small business",
+    "customer intake form spreadsheet",
+    "client folder structure template",
+    "document naming convention example",
+    "new client intake checklist",
+    "form abandonment calculator",
+    "client document management template"
+  ],
+  "guides": [
+    "intake-form-friction-guide",
+    "client-file-naming-folder-structure-guide"
+  ]
+}

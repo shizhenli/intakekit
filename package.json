@@ -1,0 +1,16 @@
+{
+  "name": "intakekit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "IntakeKit — modern calculators and offline spreadsheets for Small businesses organizing client intake forms and file records.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0"
+  }
+}
